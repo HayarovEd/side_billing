@@ -1,0 +1,15 @@
+# Copy this file to deploy.local.ps1 (gitignored) and fill in your server & project values
+
+# Server connection
+$ServerHost = "192.168.1.10"
+$Port = 22
+$User = "appuser"
+$Password = ""
+# $SudoPassword = ""  # Optional: only if sudo password differs from SSH password
+
+# Service & app settings
+$ServiceName = "my_service"
+$RemoteDir = "/home/appuser/my_service"
+$RemoteJarName = "my_service.jar"
+$HealthUrl = "http://127.0.0.1:8080/actuator/health"  # Optional: leave empty to check only HealthPort / systemd status
+$HealthPort = 8080                                     # Optional: leave 0 to check only systemd status
