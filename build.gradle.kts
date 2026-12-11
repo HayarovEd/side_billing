@@ -1,3 +1,5 @@
+import io.mateo.cxf.codegen.wsdl2java.Wsdl2Java
+
 buildscript {
 	repositories {
 		gradlePluginPortal()
@@ -8,7 +10,7 @@ buildscript {
 	}
 }
 
-import io.mateo.cxf.codegen.wsdl2java.Wsdl2Java
+
 
 plugins {
 	kotlin("jvm") version "2.2.21"
@@ -19,7 +21,7 @@ plugins {
 	id("idea")
 }
 
-group = "com.impuls.billing"
+group = "com.kvadroks.billing"
 version = "0.0.1-SNAPSHOT"
 
 java {
@@ -76,7 +78,7 @@ val generatedSourcesDir = file("build/lanbillingWsdl2Java-wsdl2java-generated-so
 val lanbillingWsdl2Java = tasks.register<Wsdl2Java>("lanbillingWsdl2Java") {
 	toolOptions {
 		wsdl.set(file("docs/wsdl.xml").absolutePath)
-		packageNames.set(listOf("com.impuls.billing.soap.generated"))
+		packageNames.set(listOf("com.kvadroks.billing.soap.generated"))
 		markGenerated.set(true)
 		autoNameResolution.set(true)
 	}
