@@ -38,3 +38,7 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+### Environment Secrets ###
+.env
+deploy.local.ps1
